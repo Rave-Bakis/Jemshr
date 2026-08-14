@@ -10,7 +10,12 @@ DEPLOY TO NETLIFY
 3. Go to Deploys and drag the JEMS-HR-Solutions-Revised-Netlify.zip file into the manual deploy area.
 4. Netlify will publish the files and automatically detect the consultation form.
 5. In Netlify, open Forms to confirm that “jems-consultation” appears.
-6. Set form notification emails so new inquiries are delivered to info@jemshr.ca.
+6. Set the notification email so new inquiries are delivered to info@jemshr.ca:
+   a. In the site dashboard, go to Site configuration > Forms > Form notifications.
+   b. Click "Add notification" > "Email notification".
+   c. Enter info@jemshr.ca as the email to notify, and select the "jems-consultation" form.
+   d. Save. This step is required — Netlify does not send form emails until a
+      notification email is configured here; it cannot be set from the site files.
 7. Connect the final site to your preferred custom domain.
 
 Before launch, confirm the email address, phone number, privacy wording, and social profiles. The form is configured to avoid collecting sensitive employee information.

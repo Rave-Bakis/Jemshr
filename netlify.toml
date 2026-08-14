@@ -1,0 +1,6 @@
+[build]
+  publish = "."
+
+# Form submissions notification recipient (info@jemshr.ca) must be set
+# in the Netlify dashboard: Site configuration > Forms > Form notifications.
+# See NETLIFY-INSTRUCTIONS.txt.
