@@ -1,0 +1,16 @@
+JEMS HR SOLUTIONS REVISED WEBSITE — TEST & NETLIFY UPLOAD
+
+TEST LOCALLY
+1. Unzip this package.
+2. Open index.html in a modern browser.
+
+DEPLOY TO NETLIFY
+1. Sign in to Netlify.
+2. Open your existing JEMS site or create a new site.
+3. Go to Deploys and drag the JEMS-HR-Solutions-Revised-Netlify.zip file into the manual deploy area.
+4. Netlify will publish the files and automatically detect the consultation form.
+5. In Netlify, open Forms to confirm that “jems-consultation” appears.
+6. Set form notification emails so new inquiries are delivered to info@jemshr.ca.
+7. Connect the final site to your preferred custom domain.
+
+Before launch, confirm the email address, phone number, privacy wording, and social profiles. The form is configured to avoid collecting sensitive employee information.
